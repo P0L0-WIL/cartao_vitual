@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+ }
+ section {
+   display: flex;
+   align-items: center;
+   position: relative;
+   min-height: 100vh;
+   width: 100%;
+   background: #121321;
+   color: azure;
+   justify-content: center;
+
+   
+ }
+ section::before{
+   content: "";
+   position: absolute;
+   height: 240px;
+   width: 240px;
+   border-radius: 100%;
+   transform: translate(-150px, -100px) ;
+   background: linear-gradient(90deg, #b74545, #5fcece);
+ }
+  section::after{
+   content: "";
+   position: absolute;
+   height: 240px;
+   width: 240px;
+   border-radius: 50%;
+   transform: translate(150px, 100px) ;
+   background: linear-gradient(90deg, #b74545, #5fcece);
+ }
+ .container {
+  display: flex;
+  position: relative;
+  height: 240px;
+  width: 378px;
+  z-index: 100;
+    box-shadow: 30px #000000 ;
+
+
+
+ }
+ .container .card {
+  height: 100%;
+  width: 100%;
+  padding: 25px;
+  border-radius: 10px 30px 10px 30px;
+  backdrop-filter: blur(25px);
+  background: rgba(rgb(255, 255, 255, 0.1));
+  box-shadow: 30px #000000 ;
+  border: 1px solid rgba(rgb(255, 255, 255, 0.1));
+ }
+ .front-face .header,
+ .front-face .logo{
+  display: flex;
+  align-items: center;
+ }
+ .front-face .header{
+  justify-content: space-between;
+  margin-right: 10px;
+ }
+ .front-face .logo img{
+  width: 70px;
+  margin: 10px 10px 10px 0px;
+ }
+ .front-face .chip {
+  width: 50px;
+  height: 50px;
+  margin: 20px 10px 0px 270px;
+ }
+ .front-face .detalhes {
+  display: flex;
+
+  margin-top: -40px;
+  align-items: flex-end;
+  justify-content: space-between;
+ }
+h6{
+  font-size: 10px;
+  font-weight: 400;
+}
+h5.numero {
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+h5.nome {
+  margin-top: 40px; 
+}
+
